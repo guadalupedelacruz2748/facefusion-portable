@@ -1,0 +1,7 @@
+{
+  "package": "facefusion-portable",
+  "target": "FaceFusion",
+  "version": "v3.5.3",
+  "arch": "x86_64",
+  "salt": "40e33b"
+}
