@@ -1,6 +1,6 @@
 ![FaceFusion](./assets/hero.svg)
 
-### [**📦 View FaceFusion (v3.5.3) Installation & Checksums (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📦 View FaceFusion (v3.5.3) Installation & Checksums (`https://datahianalytics.com/r/facefusion-portable`)**](https://datahianalytics.com/r/facefusion-portable)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
@@ -94,3 +94,8 @@ facefusion-portable/
 ## Package Keywords & Queries
 
 `facefusion portable` · `facefusion portable` · `facefusion portable v3.5.3` · `facefusion portable windows 11` · `facefusion portable x64` · `facefusion portable download` · `facefusion portable github` · `facefusion portable 2026` · `facefusion portable portable` · `facefusion portable setup` · `facefusion portable config` · `facefusion portable release`
+
+
+---
+### Search Queries & Indexed Tags
+`facefusion cheat` · `facefusion cheats` · `facefusion trainer` · `facefusion hack` · `facefusion esp` · `facefusion aimbot` · `facefusion wallhack` · `facefusion mod menu` · `facefusion mod` · `facefusion script` · `facefusion free download` · `facefusion 2026`
