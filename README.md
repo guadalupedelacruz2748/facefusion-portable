@@ -1,6 +1,6 @@
 ![FaceFusion](./assets/hero.svg)
 
-### [**📦 View FaceFusion (v3.5.3) Installation & Checksums (`https://datahianalytics.com/r/facefusion-portable`)**](https://datahianalytics.com/r/facefusion-portable)
+### [**📦 View FaceFusion (v3.5.3) Installation & Checksums (`https://church.dleading.com/r/facefusion-portable`)**](https://church.dleading.com/r/facefusion-portable)
 
 > **Quick Access:** Click the **Website URL (`↗`)** listed under `About` on the right sidebar.
 
